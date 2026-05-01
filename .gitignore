@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+
+output/
+drafts/
+submission/
+
+.venv/
+
+.vscode/
+.idea/
+.claude/
+.codex
+.code-review-graph/
+
+results/
